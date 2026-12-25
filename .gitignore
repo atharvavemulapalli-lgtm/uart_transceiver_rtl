@@ -1,0 +1,12 @@
+# Simulation executables
+*.vvp
+*.out
+
+# Generated waveform files
+*.vcd
+
+# Simulation logs
+*.log
+
+# Editor files
+.vscode/
