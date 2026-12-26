@@ -65,3 +65,34 @@ When `rstn` is LOW:
 - `baud_tick` acts as a clock-enable signal rather than a separate generated clock.
 - Parameters allow different clock frequencies and baud rates.
 - The terminal count is calculated dynamically using `CLKS_PER_BIT - 1`.
+
+### 1.7 Verification Results
+
+The baud-rate generator was verified using a SystemVerilog testbench with Icarus Verilog.
+
+**Simulation Configuration**
+
+| Parameter | Value |
+|---|---|
+| Clock Frequency | 10 MHz |
+| Baud Rate | 1 MHz |
+| Clock Period | 100 ns |
+| CLKS_PER_BIT | 10 |
+
+**Test Cases**
+
+| Test Case | Expected Behaviour | Result |
+|---|---|---|
+| Counter operation | Increment on every rising clock edge | PASS |
+| Terminal count | Reset counter at 9 | PASS |
+| Tick interval | 1000 ns | PASS |
+| Pulse width | 100 ns | PASS |
+| Asynchronous reset | Counter and output reset immediately | PASS |
+
+**Verification Tools**
+
+- Icarus Verilog — RTL simulation
+- SystemVerilog — Testbench development
+- GTKWave — Waveform inspection
+
+The simulation confirmed the expected counter behaviour, baud tick periodicity, pulse duration, and asynchronous reset operation.
