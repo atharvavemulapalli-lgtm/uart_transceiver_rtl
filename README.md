@@ -49,8 +49,8 @@ Simulation waveforms will be inspected using GTKWave to validate data transmissi
 ## Project Status
 
 - [x] Repository setup
-- [ ] UART protocol study
-- [ ] Baud-rate generator
+- [x] UART protocol study
+- [x] Baud-rate generator
 - [ ] UART transmitter
 - [ ] UART receiver
 - [ ] Transmitter-receiver integration
